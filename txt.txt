@@ -1,0 +1,37 @@
+Bootstrap five elements
+
+form use on contact page 
+button
+alert
+badge
+dropdown
+
+extra: gallary page 
+
+forms used 
+1.contact and booking
+put them in contact form use bootstrap4forms
+
+
+deliverables
+hosted
+github source code
+ptx (power pioint)
+
+javascript 
+
+form validation
+
+image gallrry 
+
+dark mode 
+
+interative navigation
+
+javascript calcuator/
+
+advanced feature 
+1.dark mode 
+2.image slider 
+3.form validations
+
